@@ -5,6 +5,10 @@
 **Cool Macro Tool**은 엑셀 데이터와 연동하여 반복 작업을 자동화해주는 파이썬 기반의 GUI 매크로 프로그램입니다.
 마우스/키보드 동작을 녹화하고, 엑셀 파일의 데이터를 한 줄씩 읽어오며 반복 실행할 수 있습니다.
 
+## 스크린샷
+<img width="777" height="1015" alt="image" src="https://github.com/user-attachments/assets/26bc5155-d037-439e-af1f-26ee154e398e" />
+
+
 ## ✨ 주요 기능
 
 ### 🎯 스마트 보정 (Calibration)
