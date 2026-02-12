@@ -50,7 +50,7 @@ git push origin main
 if errorlevel 1 (
     echo.
     echo [WARN] 푸시 실패! 원격 저장소 주소를 확인하세요.
-    echo        예: git remote add origin https://github.com/사용자명/레포지토리명.git
+    echo        예: git remote add origin https://github.com/rochelobeJYJ/MacroTool.git
     echo.
 ) else (
     echo.
