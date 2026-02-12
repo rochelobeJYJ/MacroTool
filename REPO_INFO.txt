@@ -1,0 +1,10 @@
+[GitHub Repository Description (설명)]
+엑셀 데이터와 연동하여 마우스/키보드 작업을 자동화하는 파이썬 매크로 도구입니다. 스마트 보정, 반복 실행, 한 글자씩 타이핑 기능을 지원합니다.
+
+[Repository Tags (태그)]
+python-automation, macro-tool, excel-integration, pyautogui, tkinter, gui, windows, pynput, clipboard-manager, keyboard-macro
+
+[Instructions (사용법)]
+1. 위 '설명'을 복사하여 GitHub 레포지토리의 "About" 섹션에 붙여넣으세요.
+2. '태그'를 추가하여 검색이 잘 되도록 설정하세요.
+3. 생성된 `MacroTool_v1.0.zip` 파일은 GitHub 레포지토리의 "Releases" 탭에 업로드하세요.
