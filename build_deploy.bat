@@ -100,6 +100,15 @@ if /i "%GIT_PUSH%"=="Y" (
     (echo dist/& echo build/& echo __pycache__/& echo *.spec& echo *.zip& echo *.pyc& echo macro_memo.txt) > .gitignore
     git add .
     git commit -m "Release %VERSION%"
+    
+    :: 리모트 설정
+    git remote get-url origin >nul 2>&1
+    if errorlevel 1 (
+        git remote add origin https://github.com/rochelobeJYJ/MacroTool.git
+    ) else (
+        git remote set-url origin https://github.com/rochelobeJYJ/MacroTool.git
+    )
+    
     git push origin main
     echo.
     echo   Upload %ZIP_NAME% to GitHub Releases manually.
